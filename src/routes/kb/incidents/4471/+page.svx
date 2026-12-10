@@ -10,6 +10,7 @@ signature: ngvhoang96
 <script>
   import Callout from '#lib/kb/Callout.svelte';
   import RenderStamp from '#lib/kb/RenderStamp.svelte';
+  const signature = 'ngvhoang96';
 </script>
 
 Since April, people reported wrong dates in bookings, invites, and reminders. The desk export

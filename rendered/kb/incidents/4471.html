@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="../../_app/immutable/entry/start.Cs8DNj3b.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DUTjbZNf.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CamA1JGN.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DR7YAPaK.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BxQ7dVkB.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.VL85qV9F.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/0.7PCq_-ft.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/4.ClC3EiFD.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/P3Pd_6ND.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/VF11408e.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DaTetNyJ.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BqQ8o1sw.js" rel="modulepreload">
+		<!--e2jw2j--><!----><title>#4471 · two date problems, two outcomes · support kb</title>
+		<link href="../../_app/immutable/assets/runbook.COyw0cbZ.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/Callout.AbLv9dM_.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/_page.WePi3wDe.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[--><!--[0--><!--[--><!--[--><!--[-1--><!--[--><div class="kb svelte-e2jw2j"><header><a class="crumb svelte-e2jw2j" href="/kb">support desk · kb</a> <h1 class="svelte-e2jw2j">#4471 · two date problems, two outcomes</h1> <p class="meta svelte-e2jw2j"><span>owner <b>support desk</b></span> <span class="status closed svelte-e2jw2j">closed</span> <span class="svelte-e2jw2j">reviewed 2026-12-10 · 0 days ago</span></p></header> <!--[-1--><!--]--> <main><p>Since April, people reported wrong dates in bookings, invites, and reminders. The desk export
+held <strong>412 unique reports</strong> merged into #4471 by 4 October. Its 427 rows include 15 repeated
+report IDs from overlapping pages; count each report once.</p> <p>The reports describe <strong>two separate problems</strong>, not one large parser bug. The shared parser
+accounts for <strong>379 reports</strong>; the booking-form date hint accounts for <strong>33 reports</strong>. The desk
+closed #4471 on 5 October with a different outcome for each problem.</p> <aside class="note svelte-17bri61"><!---->The parser issue was fixed by `fix(dates): parse dd/mm for eu locales`. The hint issue will not be
+fixed: the booking-v3 form was retired.<!----></aside><!----> <h2>Diagnosis and outcome</h2> <table><thead><tr><th>Problem</th><th align="right">Reports</th><th>Desk outcome</th><th>Tracking issue</th></tr></thead><tbody><tr><td>Shared parser ignores the tenant’s day-first locale</td><td align="right">379</td><td>Fixed</td><td><a href="https://github.com/ngvhoang96/megadev-challenge-s01e03/issues/2" rel="nofollow">Issue #2</a></td></tr><tr><td>booking-v3 date hint conflicts with a day-first tenant locale</td><td align="right">33</td><td>Won’t fix: form retired</td><td><a href="https://github.com/ngvhoang96/megadev-challenge-s01e03/issues/1" rel="nofollow">Issue #1</a></td></tr></tbody></table> <p>The desk’s intake tag is only a guess. The split uses each report’s tenant locale, form, and
+channel, then deduplicates by report ID. Parser reports span 11 tenants; hint reports span 3.
+Five reports noted as one-day moves remain filed under their actual cause; the symptom alone does
+not define a third problem.</p> <h2>Lessons</h2> <ul><li>A merged ticket can hide independent causes; classify by tenant, locale, form, and channel.</li> <li>Count unique report IDs, not export rows, when reports occur in overlapping pages.</li> <li>A familiar symptom is not enough to group reports; verify the cause before assigning a ticket.</li></ul> <!--[0--><p class="stamp svelte-1280m42">desk ref <b class="svelte-1280m42">DR-RABX-9378</b></p><!--]--><!----><!----></main> <footer class="svelte-e2jw2j">Pages are written by people. Tables and charts are built from data at render time.</footer></div><!--]--><!--]--><!--]--><!----><!--]--><!--]--><!--]--><!----> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_e38t1u = {
+						base: new URL("../..", location).pathname.slice(0, -1),
+						version: "1796935735365"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("../../_app/immutable/entry/start.Cs8DNj3b.js").then(async (kit) => {
+						kit.init(__sveltekit_e38t1u);
+						const app = await import("../../_app/immutable/entry/app.VL85qV9F.js");
+						kit.start(app, element, {
+							node_ids: [0, 4],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>

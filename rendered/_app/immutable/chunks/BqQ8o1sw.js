@@ -1,0 +1,1 @@
+import{E as e,R as t,d as n,g as r,k as i,n as a,q as o,w as s,y as c}from"./DR7YAPaK.js";var l=e(`<aside><!></aside>`);function u(e,u){let d=a(u,`kind`,3,`note`);var f=l(),p=i(f);c(p,()=>u.children),o(f),t(()=>n(f,1,r(d()),`svelte-17bri61`)),s(e,f)}export{u as t};
